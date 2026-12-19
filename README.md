@@ -4,8 +4,8 @@ Free no-code AI agent prompt builder for any business: customer support, lead ge
 
 Give a title and business description, choose the agent job, tone and language, then copy a professional system prompt, JSON config and embed code. Works with Muse, Gemini, Claude, ChatGPT/Codex, Cursor, Windsurf, Muse, Perplexity and other AI tools.
 
-Live tool: https://tooljethub.com/ai-agent-builder/ (deploy pending)
-Calculators: https://tooljethub.com/calculator-widgets/
+Live tool: https://tooljethub.com/seo-content-tools/ai-agent-builder/
+Calculator widgets: https://tooljethub.com/calculator-widgets/ — 200+ free calculators at https://tooljethub.com
 
 ## Free vs paid
 Free: prompt builder, templates, config, embed code, small “Powered by ToolJetHub.com” attribution.
@@ -18,3 +18,18 @@ Easy free options: Google Gemini, Groq, and OpenRouter free models. See [docs/fr
 
 ## Guardrails
 Agents must not invent prices, stock, policies or guarantees. Uncertain, refund, complaint, medical, legal or financial cases hand off to a human.
+
+## 34 researched tricks, keywords and agent team rules
+
+Google (1–18) and YouTube (19–34) research locked 2026-12-20: one agent =
+one job, 5-block system prompt, separate facts block, BYOK key masking and
+validation, no key in a public embed, output escaping, voice rules,
+pre-launch injection testing, interview-me setup, classifier routing,
+approval rule, transcript review — plus keyword families and the
+agent/subagent division, nonstop work, testing-loop and final-report rules.
+See [docs/agent-builder-34-tricks-agent-team-2026-12-20.md](docs/agent-builder-34-tricks-agent-team-2026-12-20.md).
+
+Keywords people search for: free ai agent builder, no code ai agent
+builder, best no code ai agent builder, ai customer support agent, ai lead
+generation agent, ai voice receptionist, bring your own api key, free ai
+api key, system prompt template, embed ai chatbot on website.

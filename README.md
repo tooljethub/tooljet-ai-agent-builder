@@ -6,6 +6,7 @@ Give a title and business description, choose the agent job, tone and language, 
 
 Live tool: https://tooljethub.com/seo-content-tools/ai-agent-builder/
 Calculator widgets: https://tooljethub.com/calculator-widgets/ — 200+ free calculators at https://tooljethub.com
+MCP server for AI agents: https://tooljethub.com/mcp — free, read-only calculator search and ROAS / profit margin / BMI / EMI tools for MCP clients.
 
 ## Free vs paid
 Free: prompt builder, templates, config, embed code, small “Powered by ToolJetHub.com” attribution.

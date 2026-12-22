@@ -34,3 +34,13 @@ Keywords people search for: free ai agent builder, no code ai agent
 builder, best no code ai agent builder, ai customer support agent, ai lead
 generation agent, ai voice receptionist, bring your own api key, free ai
 api key, system prompt template, embed ai chatbot on website.
+
+## Agent power routing
+
+Plan before code, run only the role the task needs, verify before shipping:
+see [docs/agent-power-routing.md](docs/agent-power-routing.md) for the phase
+loop (Discuss → Plan → Execute → Verify → Ship), role table, full-power
+option menu, review gate, selective skill rule and honest AI platform
+compatibility (Muse, Claude Code, Antigravity, Gemini CLI, Cursor, Codex,
+GitHub Copilot, Windsurf). Machine-readable summary: [llms.txt](llms.txt).
+

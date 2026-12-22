@@ -11,7 +11,7 @@
 <label>Tone<select id="tone"><option>friendly and professional</option><option>formal</option><option>sales-focused</option><option>short and direct</option></select></label>
 <label>Language<input id="language" value="English"></label>
 <div class="row"><button class="primary" id="build">Build My Agent</button><button class="secondary" id="ai">AI Improve Prompt</button></div>
-<p id="status"></p></div>
+<p id="status" style="min-height:1.2em"></p></div>
 <div class="card"><h2>2. Your agent prompt</h2><textarea id="prompt" readonly></textarea><div class="row"><button class="secondary" data-copy="prompt">Copy Prompt</button><button class="secondary" id="download">Download Config JSON</button></div>
 <h3>Embed code</h3><textarea id="embed" readonly style="min-height:110px"></textarea><div class="row"><button class="secondary" data-copy="embed">Copy Embed Code</button></div>
 <p style="font-size:12px;text-align:center">Powered by <a href="https://tooljethub.com/calculator-widgets/">ToolJetHub.com</a></p></div></section></main>
@@ -28,9 +28,10 @@
 <details><summary>Can I remove Powered by?</summary><p>That is the planned paid option. Free embeds keep the small link, which helps ToolJet Hub grow.</p></details>
 <details><summary>Does it guarantee sales?</summary><p>No. It improves response speed and lead capture, but results depend on traffic, offer and follow-up.</p></details>
 </section>
-<script src="builder.js"></script><script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script><script src="builder.js"></script><script>
 let current;function run(){current=buildAgent({title:title.value,business:business.value,description:description.value,website:website.value,type:type.value,tone:tone.value,language:language.value,tools:['ROAS Calculator','Profit Margin Calculator']});prompt.value=current.prompt;embed.value=current.embed;status.textContent='Agent ready. Test it with real customer questions before publishing.'}
-build.onclick=run;ai.onclick=async()=>{status.textContent='AI improvement uses the ToolJet Hub AI endpoint when live; your local prompt is already ready.';run()};
+function feedback(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||typeof anime==='undefined')return;anime({targets:'#build',scale:[1,1.04,1],duration:260,easing:'easeOutQuad'});anime({targets:'#status',opacity:[0.4,1],duration:260,easing:'easeOutQuad'})}
+build.onclick=()=>{run();feedback()};ai.onclick=async()=>{status.textContent='AI improvement uses the ToolJet Hub AI endpoint when live; your local prompt is already ready.';run()};
 document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(document.getElementById(b.dataset.copy).value));
 download.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(current.config,null,2)],{type:'application/json'}));a.download='agent-config.json';a.click()};run();
 </script></body></html>

@@ -1,5 +1,21 @@
 # ToolJet AI Agent Builder
 
+> **One line:** Build a professional AI agent system prompt, JSON config and embed code for your business in minutes — free, no code.
+
+## Quickstart
+
+Use it live, nothing to install: [AI Agent Builder](https://tooljethub.com/seo-content-tools/ai-agent-builder/)
+
+Or clone the templates and rules:
+
+```bash
+git clone https://github.com/tooljethub/tooljet-ai-agent-builder.git
+```
+
+## Demo
+
+The live builder above is the demo — pick an agent job, tone and language, then copy the generated prompt and config.
+
 Free no-code AI agent prompt builder for any business: customer support, lead generation, sales, booking, e-commerce and agency assistants.
 
 Give a title and business description, choose the agent job, tone and language, then copy a professional system prompt, JSON config and embed code. Works with Muse, Gemini, Claude, ChatGPT/Codex, Cursor, Windsurf, Muse, Perplexity and other AI tools.

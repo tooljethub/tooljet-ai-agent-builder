@@ -1,5 +1,13 @@
 # ToolJet AI Agent Builder
 
+![Demo](assets/demo.svg)
+
+**Try it in 60 seconds:** Open index.html, describe your business, copy prompt + JSON
+
+**Who is this for:** anyone who wants a free, practical tool. **What you get:** ready files, worked examples and clear steps. **What it does NOT do:** it does not guarantee ranking, views or income.
+
+**FAQ:** Free? Yes. Sign-up? No. Licence? See LICENSE in this repo.
+
 > **One line:** Build a professional AI agent system prompt, JSON config and embed code for your business in minutes — free, no code.
 
 ## Quickstart
